@@ -1,0 +1,38 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+// For now, we'll simulate the contract interaction
+// In a real implementation, you would use the generated TypeScript bindings
+const greeting = "Hello Devs!";
+---
+
+<Layout title="Stellar Hello World Contract">
+  <h1>{greeting}</h1>
+  
+  <div class="contract-info">
+    <h2>Hello World Contract</h2>
+    <p>This frontend will interact with the Hello World contract deployed on Stellar Testnet.</p>
+    <p><strong>Current greeting:</strong> {greeting}</p>
+  </div>
+  
+  <div>
+    <h3>Contract Functions</h3>
+    <p>The Hello World contract provides a simple <code>hello</code> function that:</p>
+    <ul>
+      <li>Takes a <code>String</code> parameter</li>
+      <li>Returns a vector containing "Hello" and the input string</li>
+      <li>Can be called from other contracts or via RPC</li>
+    </ul>
+  </div>
+  
+  <div>
+    <h3>Next Steps</h3>
+    <p>To complete the frontend integration:</p>
+    <ol>
+      <li>Deploy the Hello World contract to Testnet</li>
+      <li>Generate TypeScript bindings using: <code>stellar contract bindings typescript</code></li>
+      <li>Install the generated package and use it in this frontend</li>
+    </ol>
+  </div>
+</Layout>
+
